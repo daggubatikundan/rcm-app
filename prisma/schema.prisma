@@ -1,0 +1,24 @@
+// Prisma schema configured for PostgreSQL (starter)
+datasource db {
+	provider = "postgresql"
+	url      = env("DATABASE_URL")
+}
+
+generator client {
+	provider = "prisma-client-js"
+}
+
+model User {
+	id    String @id @default(uuid())
+	email String @unique
+	name  String?
+	role  String @default("user")
+}
+
+model Claim {
+	id        String   @id @default(uuid())
+	createdAt DateTime @default(now())
+	status    String   @default("draft")
+	amount    Int
+	ownerId   String
+}

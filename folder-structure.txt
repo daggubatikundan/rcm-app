@@ -1,0 +1,74 @@
+rcm-app/
+│
+├── app/                         # Next.js App Router
+│   ├── (auth)/                  # Auth routes (grouped)
+│   │   ├── login/
+│   │   └── register/
+│   │
+│   ├── (dashboard)/             # Protected app area
+│   │   ├── layout.tsx
+│   │   ├── page.tsx             # Dashboard home
+│   │
+│   │   ├── claims/
+│   │   │   ├── page.tsx
+│   │   │   ├── actions.ts       # Server Actions
+│   │   │   └── components.tsx
+│   │   │
+│   │   ├── billing/
+│   │   ├── payments/
+│   │   ├── insurance/
+│   │   └── reports/
+│   │
+│   ├── api/                     # Optional (webhooks, 3rd party)
+│   │   ├── webhooks/
+│   │   └── health/
+│   │
+│   ├── layout.tsx               # Root layout
+│   ├── page.tsx                 # Marketing / landing
+│   └── globals.css
+│
+├── components/                  # Reusable UI components
+│   ├── ui/                      # shadcn components (button, modal)
+│   ├── layout/                  # Navbar, Sidebar
+│   ├── charts/                  # Financial dashboards
+│   └── forms/
+│
+├── lib/                         # Shared utilities
+│   ├── auth.ts                  # Auth config
+│   ├── db.ts                    # Prisma client
+│   ├── permissions.ts           # RBAC
+│   ├── validators.ts            # Zod schemas
+│   ├── money.ts                 # Currency helpers
+│   └── dates.ts
+│
+├── server/                      # Server-only logic
+│   ├── claims/
+│   │   ├── claim.service.ts
+│   │   └── claim.workflow.ts
+│   │
+│   ├── billing/
+│   ├── payments/
+│   ├── insurance/
+│   └── reports/
+│
+├── prisma/
+│   ├── schema.prisma
+│   ├── migrations/
+│   └── seed.ts
+│
+├── jobs/                        # Background jobs
+│   ├── claim-retry.ts
+│   ├── payment-posting.ts
+│   └── denial-check.ts
+│
+├── public/
+│
+├── styles/
+│   └── tailwind.css
+│
+├── .env
+├── next.config.js
+├── tailwind.config.ts
+├── tsconfig.json
+├── package.json
+└── README.md
