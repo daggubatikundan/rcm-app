@@ -11,21 +11,23 @@
         "prisma:migrate": "prisma migrate dev"
     },
     "dependencies": {
-        "next": "14.0.0",
+        "@auth/core": "^0.41.1",
+        "@auth/prisma-adapter": "^2.11.1",
+        "@prisma/client": "^5.7.0",
+        "@supabase/supabase-js": "^2.38.0",
+        "autoprefixer": "^10.4.0",
+        "inngest": "^3.3.0",
+        "next": "^14.2.35",
+        "postcss": "^8.4.0",
+        "prisma": "^5.7.0",
         "react": "18.2.0",
         "react-dom": "18.2.0",
-        "@supabase/supabase-js": "2.2.0",
-        "@prisma/client": "4.18.0",
-        "prisma": "4.18.0",
-        "tailwindcss": "3.4.0",
-        "postcss": "8.4.0",
-        "autoprefixer": "10.4.0",
-        "inngest": "0.21.0",
-        "@auth/core": "1.0.0"
+        "tailwindcss": "^3.4.0"
     },
     "devDependencies": {
-        "typescript": "5.1.6",
-        "@types/node": "20.0.0",
-        "@types/react": "18.2.0"
+        "@types/node": "^20.0.0",
+        "@types/react": "^18.2.0",
+        "@types/react-dom": "^18.2.0",
+        "typescript": "^5.8.0"
     }
 }
